@@ -8,7 +8,7 @@ import Nav from "./components/Nav.jsx";
 export default function App() {
   return (
     <div className="App">
-      <Nav /> {/* ← THIS is what you're missing */}
+      <Nav />
       <Routes>
         <Route path="/" element={<Main />} />
         <Route path="/currencies" element={<Currencies />} />
